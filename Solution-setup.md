@@ -2,7 +2,7 @@ The solution is set up in several projects, all with their own resposibility.
 
 These projects are:
 - NetModuleWrapper  
-  C++ wrapper around MTA's (closed source) net library. This only purpose this project servers is setting up the network library, and sending and receiving packets to connected and from connected players.
+  C++ wrapper around MTA's (closed source) net library. The only purpose this project serves is setting up the network library, and sending and receiving packets to connected and from connected players.
 - MtaServer.Net  
   C# wrapper around the C++ wrapper, using `DllImport`s to call functions in the C++ wrapper.
 - MtaServer.Packets  
